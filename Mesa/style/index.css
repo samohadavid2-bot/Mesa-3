@@ -1,0 +1,459 @@
+/* ===== HEADER ===== */
+
+.titleDiv {
+  background: linear-gradient(135deg, #1e40af, #3b82f6);
+  padding: 20px 14px 28px;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* כותרת */
+.title {
+  margin: 0;
+  font-size: clamp(20px, 5vw, 26px);
+  font-weight: 700;
+  text-align: center;
+  color: #ffffff;
+}
+
+/* תאריך */
+.date {
+  margin-top: 6px;
+  font-size: clamp(12px, 3vw, 14px);
+  font-weight: 500;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* ===== DATA ROW ===== */
+
+.data {
+  margin-top: 20px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 0 4px;
+}
+
+/* ===== STAT SQUARE ===== */
+
+.calorisDiv {
+  flex: 1;
+  max-width: 85px;
+  aspect-ratio: 1 / 1;
+  background-color: #2563eb;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.calorisDiv:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+
+/* כותרת בתוך הריבוע */
+.calorisDiv p:first-child {
+  margin: 0;
+  font-size: clamp(11px, 2.5vw, 13px);
+  font-weight: 500;
+  opacity: 0.85;
+}
+
+/* מספר */
+.calorisDiv p:last-child {
+  margin-top: 4px;
+  font-size: clamp(18px, 4vw, 22px);
+  font-weight: 700;
+  line-height: 1;
+}
+
+/* ===== RESET BUTTON ===== */
+
+.reastBtn {
+  position: fixed;
+  bottom: 60px;
+  right: 16px;
+  width: 140px;
+  height: 54px;
+  background: linear-gradient(135deg, #1e40af, #3b82f6);
+  color: white;
+  border: none;
+  border-radius: 35px;
+  font-size: 20px;
+  cursor: pointer;
+  z-index: 9999;
+  box-shadow: 0 8px 20px rgba(30, 58, 138, 0.35);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  margin-bottom: 15px;
+}
+
+.reastBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(30, 58, 138, 0.45);
+}
+
+.reastBtn:active {
+  transform: translateY(2px) scale(0.97);
+  box-shadow: 0 5px 15px rgba(30, 58, 138, 0.35);
+}
+
+/* ===== HISTORY SECTION ===== */
+
+.history {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 300px);
+  text-align: center;
+  font-size: clamp(16px, 4vw, 18px);
+  font-weight: bold;
+  color: #333;
+  padding: 20px;
+}
+
+/* ===== MESSAGES ===== */
+
+.noneMassage {
+  font-size: clamp(20px, 5vw, 30px);
+  font-weight: bold;
+  text-align: center;
+  color: #333;
+  padding: 0 16px;
+}
+
+.G {
+  display: block;
+  margin-top: 6px;
+  margin-bottom: 8px;
+  font-weight: bold;
+  font-size: clamp(14px, 3.5vw, 16px);
+}
+
+.carNeed, .calNeed, .proNeed, .fatNeed {
+  font-size: clamp(15px, 3.5vw, 18px);
+}
+
+/* ===== מובייל קטן - עד 375px ===== */
+@media (max-width: 375px) {
+  .titleDiv {
+    padding: 16px 12px 24px;
+    border-bottom-left-radius: 18px;
+    border-bottom-right-radius: 18px;
+  }
+  
+  .title {
+    font-size: 18px;
+  }
+  
+  .date {
+    margin-top: 5px;
+    font-size: 11px;
+  }
+  
+  .data {
+    margin-top: 18px;
+    gap: 8px;
+    padding: 0 2px;
+  }
+  
+  .calorisDiv {
+    max-width: 75px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+  }
+  
+  .calorisDiv p:first-child {
+    font-size: 10px;
+  }
+  
+  .calorisDiv p:last-child {
+    margin-top: 3px;
+    font-size: 16px;
+  }
+  
+  .reastBtn {
+    bottom: 55px;
+    right: 12px;
+    width: 120px;
+    height: 48px;
+    font-size: 18px;
+    border-radius: 30px;
+    margin-bottom: 12px;
+  }
+  
+  .history {
+    min-height: calc(100vh - 280px);
+    font-size: 15px;
+    padding: 16px;
+  }
+  
+  .noneMassage {
+    font-size: 18px;
+  }
+  
+  .G {
+    margin-top: 5px;
+    margin-bottom: 6px;
+    font-size: 13px;
+  }
+  
+  .carNeed, .calNeed, .proNeed, .fatNeed {
+    font-size: 14px;
+  }
+}
+
+/* ===== מובייל רגיל - 376px עד 480px ===== */
+@media (min-width: 376px) and (max-width: 480px) {
+  .titleDiv {
+    padding: 18px 13px 26px;
+    border-bottom-left-radius: 19px;
+    border-bottom-right-radius: 19px;
+  }
+  
+  .title {
+    font-size: 22px;
+  }
+  
+  .date {
+    font-size: 13px;
+  }
+  
+  .data {
+    margin-top: 20px;
+    gap: 9px;
+  }
+  
+  .calorisDiv {
+    max-width: 80px;
+    border-radius: 13px;
+  }
+  
+  .calorisDiv p:first-child {
+    font-size: 11px;
+  }
+  
+  .calorisDiv p:last-child {
+    font-size: 18px;
+  }
+  
+  .reastBtn {
+    width: 130px;
+    height: 50px;
+    font-size: 19px;
+    bottom: 58px;
+    right: 14px;
+  }
+  
+  .history {
+    min-height: calc(100vh - 290px);
+    font-size: 16px;
+  }
+  
+  .noneMassage {
+    font-size: 22px;
+  }
+}
+
+/* ===== טאבלט - 481px עד 768px ===== */
+@media (min-width: 481px) and (max-width: 768px) {
+  .titleDiv {
+    padding: 22px 15px 30px;
+    border-bottom-left-radius: 22px;
+    border-bottom-right-radius: 22px;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  
+  .title {
+    font-size: 24px;
+  }
+  
+  .date {
+    font-size: 14px;
+  }
+  
+  .data {
+    margin-top: 24px;
+    gap: 12px;
+    padding: 0 8px;
+  }
+  
+  .calorisDiv {
+    max-width: 90px;
+    border-radius: 15px;
+    box-shadow: 0 5px 14px rgba(0, 0, 0, 0.22);
+  }
+  
+  .calorisDiv p:first-child {
+    font-size: 12px;
+  }
+  
+  .calorisDiv p:last-child {
+    font-size: 20px;
+  }
+  
+  .reastBtn {
+    width: 150px;
+    height: 56px;
+    font-size: 21px;
+    bottom: 65px;
+    right: 18px;
+    border-radius: 38px;
+  }
+  
+  .history {
+    min-height: calc(100vh - 320px);
+    font-size: 17px;
+  }
+  
+  .noneMassage {
+    font-size: 26px;
+  }
+}
+
+/* ===== מחשב - 769px ומעלה ===== */
+@media (min-width: 769px) {
+  .titleDiv {
+    padding: 24px 16px 32px;
+    border-bottom-left-radius: 24px;
+    border-bottom-right-radius: 24px;
+    max-width: 700px;
+    margin: 0 auto;
+  }
+  
+  .title {
+    font-size: 26px;
+  }
+  
+  .date {
+    font-size: 14px;
+  }
+  
+  .data {
+    margin-top: 26px;
+    gap: 14px;
+    padding: 0 10px;
+  }
+  
+  .calorisDiv {
+    max-width: 95px;
+    border-radius: 16px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+  }
+  
+  .calorisDiv p:first-child {
+    font-size: 13px;
+  }
+  
+  .calorisDiv p:last-child {
+    font-size: 22px;
+  }
+  
+  .reastBtn {
+    width: 160px;
+    height: 60px;
+    font-size: 24px;
+    bottom: 60px;
+    right: 20px;
+    border-radius: 40px;
+    box-shadow: 0 10px 25px rgba(30, 58, 138, 0.4);
+  }
+  
+  .history {
+    min-height: calc(100vh - 360px);
+    font-size: 18px;
+  }
+  
+  .noneMassage {
+    font-size: 30px;
+  }
+  
+  .carNeed, .calNeed, .proNeed, .fatNeed {
+    font-size: 18px;
+  }
+}
+
+/* ===== מסכים גדולים מאוד - 1200px ומעלה ===== */
+@media (min-width: 1200px) {
+  .titleDiv {
+    max-width: 800px;
+    padding: 28px 20px 36px;
+  }
+  
+  .title {
+    font-size: 28px;
+  }
+  
+  .date {
+    font-size: 15px;
+  }
+  
+  .data {
+    margin-top: 30px;
+    gap: 16px;
+  }
+  
+  .calorisDiv {
+    max-width: 105px;
+    border-radius: 18px;
+  }
+  
+  .calorisDiv p:first-child {
+    font-size: 14px;
+  }
+  
+  .calorisDiv p:last-child {
+    font-size: 24px;
+  }
+  
+  .reastBtn {
+    width: 170px;
+    height: 64px;
+    font-size: 26px;
+    bottom: 70px;
+    right: 30px;
+  }
+}
+
+/* ===== התאמה למצב landscape במובייל ===== */
+@media (max-width: 768px) and (orientation: landscape) {
+  .titleDiv {
+    padding: 16px 14px 20px;
+  }
+  
+  .data {
+    margin-top: 16px;
+    gap: 8px;
+  }
+  
+  .calorisDiv {
+    max-width: 70px;
+  }
+  
+  .calorisDiv p:last-child {
+    font-size: 16px;
+  }
+  
+  .reastBtn {
+    bottom: 50px;
+    width: 120px;
+    height: 45px;
+    font-size: 18px;
+  }
+  
+  .history {
+    min-height: calc(100vh - 220px);
+  }
+}
